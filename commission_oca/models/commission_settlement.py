@@ -86,6 +86,23 @@ class CommissionSettlement(models.Model):
             res.append((updated_values["agent_id"], subtype_ids, False))
         return res
 
+    def grouped_report_lines(self):
+        """Settled amount by day and commission, for the grouped report."""
+        self.ensure_one()
+        groups = self.env["commission.settlement.line"]._read_group(
+            [("settlement_id", "=", self.id)],
+            groupby=["date:day", "commission_id"],
+            aggregates=["settled_amount:sum"],
+        )
+        return [
+            {
+                "date": day,
+                "commission": commission.display_name,
+                "settled_amount": settled_amount,
+            }
+            for day, commission, settled_amount in groups
+        ]
+
 
 class SettlementLine(models.Model):
     _name = "commission.settlement.line"

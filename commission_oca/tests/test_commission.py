@@ -3,6 +3,8 @@
 # Copyright 2016-2022 Tecnativa - Pedro M. Baeza
 # License AGPL-3 - See https://www.gnu.org/licenses/agpl-3.0.html
 
+from datetime import date
+
 from dateutil.relativedelta import relativedelta
 
 from odoo import fields
@@ -200,11 +202,55 @@ class TestCommission(TestCommissionBase):
         settlement = self._create_settlement(
             self.agent_monthly, self.commission_net_paid
         )
-        html = (
-            self.env["ir.actions.report"]
-            ._render_qweb_html(
-                "commission_oca.action_report_settlement", settlement.ids
-            )[0]
-            .decode()
+        for report in (
+            "commission_oca.action_report_settlement",
+            "commission_oca.action_grouped_report_settlement",
+        ):
+            html = (
+                self.env["ir.actions.report"]
+                ._render_qweb_html(report, settlement.ids)[0]
+                .decode()
+            )
+            self.assertIn(self.agent_monthly.name, html, report)
+
+    def test_grouped_report_lines(self):
+        settlement = self.env["commission.settlement"].create(
+            {
+                "name": "Test Settlement",
+                "agent_id": self.agent_monthly.id,
+                "date_from": "2025-10-01",
+                "date_to": "2025-10-31",
+                "company_id": self.company.id,
+                "currency_id": self.company.currency_id.id,
+            }
         )
-        self.assertIn(self.agent_monthly.name, html)
+        self.env["commission.settlement.line"].create(
+            [
+                {
+                    "settlement_id": settlement.id,
+                    "date": line_date,
+                    "commission_id": commission.id,
+                    "settled_amount": amount,
+                    "currency_id": self.company.currency_id.id,
+                }
+                for line_date, commission, amount in (
+                    ("2025-10-29", self.commission_net_paid, 100.0),
+                    ("2025-10-29", self.commission_net_paid, 50.0),
+                    ("2025-10-30", self.commission_section_invoice, 200.0),
+                )
+            ]
+        )
+        self.assertEqual(
+            [
+                (line["date"], line["commission"], line["settled_amount"])
+                for line in settlement.grouped_report_lines()
+            ],
+            [
+                (date(2025, 10, 29), self.commission_net_paid.display_name, 150.0),
+                (
+                    date(2025, 10, 30),
+                    self.commission_section_invoice.display_name,
+                    200.0,
+                ),
+            ],
+        )
