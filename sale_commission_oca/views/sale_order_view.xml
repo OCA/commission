@@ -6,13 +6,14 @@
         <field name="inherit_id" ref="sale.view_order_form" />
         <field name="arch" type="xml">
             <xpath
-                expr="//field[@name='order_line']/list//field[@name='price_subtotal']"
+                expr="//field[@name='order_line']/list/field[@name='discount']"
                 position="after"
             >
                 <button
                     name="button_edit_agents"
                     title="Edit agents"
-                    icon="fa-users"
+                    icon="group"
+                    icon_class="oi-filled"
                     invisible="commission_free or invoice_lines"
                     type="object"
                 />
