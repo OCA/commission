@@ -5,12 +5,16 @@
         <field name="model">product.template</field>
         <field name="inherit_id" ref="product.product_template_form_view" />
         <field name="arch" type="xml">
-            <label for="sale_ok" position="after">
-                <div>
-                    <field name="commission_free" />
+            <span name="sale_option" position="after">
+                <span class="d-inline-flex">
+                    <field
+                        name="commission_free"
+                        widget="boolean_checkbox"
+                        class="w-auto"
+                    />
                     <label for="commission_free" />
-                </div>
-            </label>
+                </span>
+            </span>
         </field>
     </record>
 </odoo>
