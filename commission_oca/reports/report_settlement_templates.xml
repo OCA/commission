@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <odoo>
     <template id="report_settlement_document">
-        <t t-set="o" t-value="o.with_context(lang=o.agent_id.lang)" />
         <t t-call="web.external_layout">
+            <!-- A direct t-set makes Odoo evaluate this content before the layout,
+                 so the layout gets the address set below -->
+            <t t-set="o" t-value="o.with_context(lang=o.agent_id.lang)" />
             <div class="row">
                 <div class="offset-col-6 col-6" name="address">
                     <t t-set="address">
