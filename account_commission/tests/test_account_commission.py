@@ -22,6 +22,13 @@ class TestAccountCommission(TestCommissionBase):
         cls.journal = cls.env["account.journal"].search(
             [("type", "=", "purchase"), ("company_id", "=", cls.company.id)], limit=1
         )
+        if not cls.env.company.chart_template_id:
+            coa = cls.env.ref("l10n_generic_coa.configurable_chart_template", False)
+            if not coa:
+                coa = cls.env["account.chart.template"].search(
+                    [("visible", "=", True)], limit=1
+                )
+            coa.try_loading(company=cls.env.company, install_demo=False)
         cls.commission_net_paid.write({"invoice_state": "paid"})
         cls.commission_net_invoice = cls.commission_model.create(
             {
