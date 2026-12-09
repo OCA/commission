@@ -24,6 +24,13 @@
         <record id="base.group_system" model="res.groups">
             <field name="implied_ids" eval="[(4, ref('group_commission_manager'))]" />
         </record>
+        <record id="rule_commission_multi_company" model="ir.rule">
+            <field name="name">Commission multi company rule</field>
+            <field name="model_id" ref="model_commission" />
+            <field
+                name="domain_force"
+            >[('company_id', 'in', [company_ids] + [False])]</field>
+        </record>
     </data>
     <data noupdate="1">
         <record id="rule_settlement_multi_company" model="ir.rule">
