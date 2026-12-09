@@ -22,6 +22,13 @@ class TestAccountCommission(TestCommissionBase):
         cls.journal = cls.env["account.journal"].search(
             [("type", "=", "purchase"), ("company_id", "=", cls.company.id)], limit=1
         )
+        if not cls.env.company.chart_template_id:
+            coa = cls.env.ref("l10n_generic_coa.configurable_chart_template", False)
+            if not coa:
+                coa = cls.env["account.chart.template"].search(
+                    [("visible", "=", True)], limit=1
+                )
+            coa.try_loading(company=cls.env.company, install_demo=False)
         cls.commission_net_paid.write({"invoice_state": "paid"})
         cls.commission_net_invoice = cls.commission_model.create(
             {
@@ -544,6 +551,7 @@ class TestAccountCommission(TestCommissionBase):
         today = fields.Date.today()
         # Create an invoice
         invoice = self._create_invoice(agent, commission, today, currency=None)
+        invoice.invoice_line_ids.price_unit = 5.0
         invoice.action_post()
         # Register payment for invoice
         payment_journal = self.env["account.journal"].search(
@@ -556,7 +564,7 @@ class TestAccountCommission(TestCommissionBase):
             .create({"journal_id": payment_journal.id})
         )
         register_payments.action_create_payments()
-        # Make a parcial refund for the invoice
+        # Make a partial refund for the invoice
         move_reversal = (
             self.env["account.move.reversal"]
             .with_context(active_model="account.move", active_ids=invoice.id)
@@ -572,7 +580,7 @@ class TestAccountCommission(TestCommissionBase):
             self.env["account.move"].browse(move_reversal.reverse_moves()["res_id"])
         )
         with refund_form.invoice_line_ids.edit(0) as line:
-            line.price_unit -= 2
+            line.price_unit = 3.0
         refund = refund_form.save()
         refund.action_post()
         # Register payment for the refund
@@ -623,6 +631,7 @@ class TestAccountCommission(TestCommissionBase):
         today = fields.Date.today()
         # Create an invoice
         invoice = self._create_invoice(agent, commission, today, currency=None)
+        invoice.invoice_line_ids.price_unit = 5.0
         invoice.action_post()
         # Create a full refund and a new invoice
         move_reversal = (
@@ -640,7 +649,7 @@ class TestAccountCommission(TestCommissionBase):
             self.env["account.move"].browse(move_reversal.reverse_moves()["res_id"])
         )
         with invoice2_form.invoice_line_ids.edit(0) as line:
-            line.price_unit -= 2
+            line.price_unit = 3.0
         invoice2 = invoice2_form.save()
         invoice2.action_post()
         # Register payment for the new invoice
