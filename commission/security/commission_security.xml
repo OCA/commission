@@ -29,7 +29,7 @@
             <field name="model_id" ref="model_commission" />
             <field
                 name="domain_force"
-            >[('company_id', 'in', [company_ids] + [False])]</field>
+            >[('company_id', 'in', company_ids + [False])]</field>
         </record>
     </data>
     <data noupdate="1">
