@@ -42,6 +42,7 @@ class Commission(models.Model):
         "the profit only, taken the cost from the product.",
     )
     settlement_type = fields.Selection(selection="_selection_settlement_type")
+    company_id = fields.Many2one(comodel_name="res.company", default=False)
 
     @api.model
     def _selection_settlement_type(self):

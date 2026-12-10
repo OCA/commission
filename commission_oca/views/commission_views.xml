@@ -9,6 +9,7 @@
                 <field name="commission_type" />
                 <field name="settlement_type" />
                 <field name="amount_base_type" />
+                <field name="company_id" groups="base.group_multi_company" />
             </list>
         </field>
     </record>
@@ -27,6 +28,11 @@
                     <group string="General information">
                         <group>
                             <field name="name" />
+                            <field name="active" invisible="1" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
                         </group>
                         <group name="commision_params">
                             <field name="commission_type" />
