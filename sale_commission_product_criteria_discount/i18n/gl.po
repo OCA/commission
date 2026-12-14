@@ -6,109 +6,133 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 21:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model,name:sale_commission_product_criteria_discount.model_sale_order_line_agent
+#, fuzzy
 msgid "Agent detail of commission line in order lines"
-msgstr ""
+msgstr "Detalle do axente da liña de comisión nas liñas do pedido"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model.fields.selection,name:sale_commission_product_criteria_discount.selection__res_config_settings__default_based_on__sol
+#, fuzzy
 msgid "Any Sale Order Line"
-msgstr ""
+msgstr "Calquera liña de pedido de venda"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_discount.field_commission_item__based_on
+#, fuzzy
 msgid "Based On"
-msgstr ""
+msgstr "Baseado en"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model,name:sale_commission_product_criteria_discount.model_commission_item
+#, fuzzy
 msgid "Commission Item"
-msgstr ""
+msgstr "Detalle da comisión"
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.commission_item_form_view_inherit
+#, fuzzy
 msgid "Commission by discount"
-msgstr ""
+msgstr "Comisión por desconto"
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.res_config_settings_view_form
+#, fuzzy
 msgid "Commissions"
-msgstr ""
+msgstr "Comisións"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model,name:sale_commission_product_criteria_discount.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_discount.field_res_config_settings__default_based_on
+#, fuzzy
 msgid "Default Based On"
-msgstr ""
+msgstr "Predeterminado baseado en"
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.res_config_settings_view_form
+#, fuzzy
 msgid "Default commission item based on value."
-msgstr ""
+msgstr "Elemento de comisión predeterminado baseado no valor."
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Disc. From"
-msgstr ""
+msgstr "Desc. desde"
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Disc. To"
-msgstr ""
+msgstr "Desc. ata"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model.fields.selection,name:sale_commission_product_criteria_discount.selection__commission_item__based_on__discount
 #: model:ir.model.fields.selection,name:sale_commission_product_criteria_discount.selection__res_config_settings__default_based_on__discount
+#, fuzzy
 msgid "Discount"
-msgstr ""
+msgstr "Desconto"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_discount.field_commission_item__discount_from
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_discount.field_sale_order_line_agent__discount_from
+#, fuzzy
 msgid "Discount From"
-msgstr ""
+msgstr "Desconto desde"
 
 #. module: sale_commission_product_criteria_discount
 #. odoo-python
 #: code:addons/sale_commission_product_criteria_discount/models/commission.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Discount From should be lower than the Discount To."
-msgstr ""
+msgstr "O desconto desde debe ser inferior ao desconto ata."
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.commission_item_form_view_inherit
+#, fuzzy
 msgid "Discount From, %"
-msgstr ""
+msgstr "Desconto desde, %"
 
 #. module: sale_commission_product_criteria_discount
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_discount.field_commission_item__discount_to
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_discount.field_sale_order_line_agent__discount_to
+#, fuzzy
 msgid "Discount To"
-msgstr ""
+msgstr "Desconto ata"
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.commission_item_form_view_inherit
+#, fuzzy
 msgid "Discount To, %"
-msgstr ""
+msgstr "Desconto ata, %"
 
 #. module: sale_commission_product_criteria_discount
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_discount.commission_item_form_view_inherit
+#, fuzzy
 msgid ""
 "Please note! \"Discount From\" must start from decimal\n"
 "                        (e.g. 10.01).\n"
 "                        <br/>\n"
 "                        Only exception is if \"Discount From\" is 0 (e.g. 0.00)."
 msgstr ""
+"Teña en conta! \"Desconto desde\" debe comezar por un decimal\n"
+"                        (p. ex. 10.01).\n"
+"                        <br/>\n"
+"                        A única excepción é se \"Desconto desde\" é 0 (p. "
+"ex. 0.00)."
