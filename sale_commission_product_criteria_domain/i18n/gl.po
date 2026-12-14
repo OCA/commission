@@ -6,242 +6,293 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 21:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__agent_id
+#, fuzzy
 msgid "Agent"
-msgstr ""
+msgstr "Agente"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__agent_group_ids
+#, fuzzy
 msgid "Agent Group"
-msgstr ""
+msgstr "Grupo de axentes"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_account_invoice_line_agent
+#, fuzzy
 msgid "Agent detail of commission line in invoice lines"
-msgstr ""
+msgstr "Detalle do axente da liña de comisión nas liñas de factura"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_sale_order_line_agent
+#, fuzzy
 msgid "Agent detail of commission line in order lines"
-msgstr ""
+msgstr "Detalle do axente da liña de comisión nas liñas do pedido"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__partner_agent_ids
 #: model_terms:ir.ui.view,arch_db:sale_commission_product_criteria_domain.commission_items_group_form
+#, fuzzy
 msgid "Agents"
-msgstr ""
+msgstr "Axentes"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__agents_count
+#, fuzzy
 msgid "Agents Count"
-msgstr ""
+msgstr "Número de axentes"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_partner__allowed_commission_group_ids
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_users__allowed_commission_group_ids
+#, fuzzy
 msgid "Allowed Commission Group"
-msgstr ""
+msgstr "Grupo de comisións permitido"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_partner__allowed_commission_group_ids_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_users__allowed_commission_group_ids_domain
+#, fuzzy
 msgid "Allowed Commission Group Ids Domain"
-msgstr ""
+msgstr "Dominio de IDs de grupos de comisións permitidos"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_partner__apply_commission_restrictions
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_users__apply_commission_restrictions
+#, fuzzy
 msgid "Apply Restrictions"
-msgstr ""
+msgstr "Aplicar restricións"
 
 #. module: sale_commission_product_criteria_domain
 #. odoo-python
 #: code:addons/sale_commission_product_criteria_domain/models/commission.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "At least one group for each restriction must be selected."
-msgstr ""
+msgstr "Debe seleccionarse polo menos un grupo para cada restrición."
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_commission
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item__commission_id
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__commission_ids
+#, fuzzy
 msgid "Commission"
-msgstr ""
+msgstr "Comisión"
 
 #. module: sale_commission_product_criteria_domain
 #. odoo-python
 #: code:addons/sale_commission_product_criteria_domain/models/commission_group.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Commission Group Agents"
-msgstr ""
+msgstr "Axentes do grupo de comisións"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_commission_item
+#, fuzzy
 msgid "Commission Item"
-msgstr ""
+msgstr "Detalle da comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_commission_item_agent
+#, fuzzy
 msgid "Commission Item Agent"
-msgstr ""
+msgstr "Axente do elemento de comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_commission_items_group
+#, fuzzy
 msgid "Commission Items Group"
-msgstr ""
+msgstr "Grupo de elementos de comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_partner__commission_item_agent_ids
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_users__commission_item_agent_ids
+#, fuzzy
 msgid "Commission Items Groups"
-msgstr ""
+msgstr "Grupos de elementos de comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__group_ids
+#, fuzzy
 msgid "Commission Items Groups Restrictions"
-msgstr ""
+msgstr "Restricións dos grupos de elementos de comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_partner__commission_type
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_res_users__commission_type
+#, fuzzy
 msgid "Commission Type"
-msgstr ""
+msgstr "Tipo de comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.actions.act_window,name:sale_commission_product_criteria_domain.commission_items_group_tree_action
 #: model:ir.ui.menu,name:sale_commission_product_criteria_domain.menu_commission_items_group
+#, fuzzy
 msgid "Commission Type Items Groups"
-msgstr ""
+msgstr "Grupos de elementos do tipo de comisión"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.constraint,message:sale_commission_product_criteria_domain.constraint_commission_items_group_unique_cig_name
+#, fuzzy
 msgid ""
 "Commission items group with such name already exists. Name must be unique."
 msgstr ""
+"Xa existe un grupo de elementos de comisión con ese nome. O nome debe ser "
+"único."
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__create_uid
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__create_date
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__display_name
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item__group_id
+#, fuzzy
 msgid "Group"
-msgstr ""
+msgstr "Grupo"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__id
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__item_ids
+#, fuzzy
 msgid "Items"
-msgstr ""
+msgstr "Artigos"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent____last_update
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__write_uid
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__write_date
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model,name:sale_commission_product_criteria_domain.model_commission_line_mixin
+#, fuzzy
 msgid ""
 "Mixin model for having commission agent lines in any object inheriting from "
 "this one"
 msgstr ""
+"Modelo mixin para ter liñas de axente de comisións en calquera obxecto que "
+"herde deste"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_items_group__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item_agent__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields.selection,name:sale_commission_product_criteria_domain.selection__commission__commission_type__product_restricted
+#, fuzzy
 msgid "Product criteria (with restrictions)"
-msgstr ""
+msgstr "Criterios de produto (con restricións)"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,help:sale_commission_product_criteria_domain.field_res_partner__allowed_commission_group_ids
 #: model:ir.model.fields,help:sale_commission_product_criteria_domain.field_res_users__allowed_commission_group_ids
+#, fuzzy
 msgid "Related only to agents"
-msgstr ""
+msgstr "Relacionado só con axentes"
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,help:sale_commission_product_criteria_domain.field_commission__commission_type
 #: model:ir.model.fields,help:sale_commission_product_criteria_domain.field_commission_item__sale_commission_type
 #: model:ir.model.fields,help:sale_commission_product_criteria_domain.field_res_partner__commission_type
 #: model:ir.model.fields,help:sale_commission_product_criteria_domain.field_res_users__commission_type
+#, fuzzy
 msgid ""
 "Select the percentage type of the commission:\n"
 "* 'Fixed percentage': all commissions are computed with a fixed percentage. You can fill the percentage in the field \"Fixed percentage\".\n"
 "* 'By sections': percentage varies depending amount intervals. You can fill intervals and percentages in the section \"Rate definition\"."
 msgstr ""
+"Seleccione o tipo de porcentaxe da comisión:\n"
+"* \"Porcentaxe fixa\": todas as comisións compútanse cunha porcentaxe fixa. "
+"Pode cubrir a porcentaxe no campo \"Porcentaxe fixa\".\n"
+"* \"Por tramos\": a porcentaxe varía en función dos intervalos de importe. "
+"Pode cubrir os intervalos e porcentaxes no apartado \"Definición da tarifa\"."
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission__commission_type
 #: model:ir.model.fields,field_description:sale_commission_product_criteria_domain.field_commission_item__sale_commission_type
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: sale_commission_product_criteria_domain
 #. odoo-python
 #: code:addons/sale_commission_product_criteria_domain/models/commission_group.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You can not delete this commission group since there is related to it "
 "commission items."
 msgstr ""
+"Non pode eliminar este grupo de comisións xa que ten elementos de comisión "
+"relacionados."
 
 #. module: sale_commission_product_criteria_domain
 #: model:ir.model.constraint,message:sale_commission_product_criteria_domain.constraint_commission_item_agent_commission_item_unique_agent
+#, fuzzy
 msgid ""
 "You can only add one time each agent into Commission Items Groups "
 "Restrictions table."
 msgstr ""
+"Só pode engadir cada axente unha vez na táboa de restricións dos grupos de "
+"elementos de comisión."
