@@ -269,6 +269,7 @@ msgid "Commissions"
 msgstr "Komisyonlar"
 
 #. module: commission_oca
+#: model:ir.model.fields,field_description:commission_oca.field_commission__company_id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__company_id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__company_id
 msgid "Company"
