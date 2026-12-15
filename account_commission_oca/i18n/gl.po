@@ -6,481 +6,571 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__quantity
+#, fuzzy
 msgid "# of Qty"
-msgstr ""
+msgstr "# de cantidade"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.commission_make_invoice_form
+#, fuzzy
 msgid "(keep empty for invoicing all the pending settlements)"
-msgstr ""
+msgstr "(deixar baleiro para facturar todas as liquidacións pendentes)"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Invoice</strong>"
-msgstr ""
+msgstr "<strong>Factura</strong>"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Partner</strong>"
-msgstr ""
+msgstr "<strong>Contacto</strong>"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.report_settlement_document
+#, fuzzy
 msgid "<strong>Settlement invoice:</strong>"
-msgstr ""
+msgstr "<strong>Factura de liquidación:</strong>"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Subtotal</strong>"
-msgstr ""
+msgstr "<strong>Subtotal</strong>"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Total</strong>"
-msgstr ""
+msgstr "<strong>Total</strong>"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__agent_id
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__agent_id
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Agent"
-msgstr ""
+msgstr "Agente"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_account_invoice_line_agent
+#, fuzzy
 msgid "Agent detail of commission line in invoice lines"
-msgstr ""
+msgstr "Detalle do axente da liña de comisión nas liñas de factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_bank_statement_line__partner_agent_ids
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move__partner_agent_ids
+#, fuzzy
 msgid "Agents"
-msgstr ""
+msgstr "Axentes"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move_line__agent_ids
+#, fuzzy
 msgid "Agents & commissions"
-msgstr ""
+msgstr "Axentes e comisións"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,help:account_commission_oca.field_account_move_line__agent_ids
+#, fuzzy
 msgid "Agents/Commissions related to the invoice line."
-msgstr ""
+msgstr "Axentes/comisións relacionados coa liña de factura."
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__amount
+#, fuzzy
 msgid "Amount"
-msgstr ""
+msgstr "Importe"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move_line__any_settled
+#, fuzzy
 msgid "Any Settled"
-msgstr ""
+msgstr "Liquidada"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__balance
+#, fuzzy
 msgid "Balance"
-msgstr ""
+msgstr "Saldo"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.commission_make_invoice_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/models/commission_settlement.py:0
+#, fuzzy
 msgid "Cannot cancel an invoiced settlement."
-msgstr ""
+msgstr "Non se pode cancelar unha liquidación facturada."
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__categ_id
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Category of Product"
-msgstr ""
+msgstr "Categoría de produto"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move_line__commission_free
+#, fuzzy
 msgid "Comm. free"
-msgstr ""
+msgstr "Libre de comisión"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_commission
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__commission_id
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move_line__commission_status
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__commission_id
+#, fuzzy
 msgid "Commission"
-msgstr ""
+msgstr "Comisión"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__amount
+#, fuzzy
 msgid "Commission Amount"
-msgstr ""
+msgstr "Importe da comisión"
 
 #. module: account_commission_oca
 #: model:ir.actions.act_window,name:account_commission_oca.action_invoice_commission_analysis_report
 #: model:ir.ui.menu,name:account_commission_oca.menu_invoice_commissions_analysis
+#, fuzzy
 msgid "Commission Analysis"
-msgstr ""
+msgstr "Análise de comisión"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_bank_statement_line__commission_total
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move__commission_total
 #: model:ir.ui.menu,name:account_commission_oca.menu_invoicing_commission
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_move_line_form
+#, fuzzy
 msgid "Commissions"
-msgstr ""
+msgstr "Comisións"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__company_id
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__company_id
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__company_id
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,help:account_commission_oca.field_commission_make_invoice__company_id
+#, fuzzy
 msgid "Company related to this journal"
-msgstr ""
+msgstr "Empresa relacionada con este diario"
 
 #. module: account_commission_oca
 #: model:ir.actions.act_window,name:account_commission_oca.action_commission_make_invoices
 #: model:ir.ui.menu,name:account_commission_oca.menu_invoicing_settlements_make_invoice
+#, fuzzy
 msgid "Create Commission Invoices"
-msgstr ""
+msgstr "Crear facturas de comisións"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.commission_make_invoice_form
+#, fuzzy
 msgid "Create invoices"
-msgstr ""
+msgstr "Crear facturas"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/wizards/wizard_invoice.py:0
+#, fuzzy
 msgid "Created Invoices"
-msgstr ""
+msgstr "Facturas creadas"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__create_uid
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__create_date
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Customer"
-msgstr ""
+msgstr "Cliente"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__date
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__display_name
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__display_name
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_move_form
+#, fuzzy
 msgid "Edit agents"
-msgstr ""
+msgstr "Editar axentes"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Extended Filters"
-msgstr ""
+msgstr "Filtros avanzados"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__from_settlement
+#, fuzzy
 msgid "From Settlement"
-msgstr ""
+msgstr "Desde liquidación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_settlement__invoice_id
+#, fuzzy
 msgid "Generated Invoice"
-msgstr ""
+msgstr "Factura xerada"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_settlement__invoice_line_ids
+#, fuzzy
 msgid "Generated invoice lines"
-msgstr ""
+msgstr "Liñas de factura xeradas"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__grouped
+#, fuzzy
 msgid "Group invoices"
-msgstr ""
+msgstr "Agrupar facturas"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__id
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__id
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__invoice_id
+#, fuzzy
 msgid "Invoice"
-msgstr ""
+msgstr "Factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_settlement_line__invoice_agent_line_id
+#, fuzzy
 msgid "Invoice Agent Line"
-msgstr ""
+msgstr "Liña de axente de facturación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields.selection,name:account_commission_oca.selection__commission__invoice_state__open
+#, fuzzy
 msgid "Invoice Based"
-msgstr ""
+msgstr "Baseado en factura"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_invoice_commission_analysis_report
+#, fuzzy
 msgid "Invoice Commission Analysis Report"
-msgstr ""
+msgstr "Informe analítico de facturas de comisión"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__date_invoice
+#, fuzzy
 msgid "Invoice Date"
-msgstr ""
+msgstr "Data da factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__invoice_line_id
+#, fuzzy
 msgid "Invoice Line"
-msgstr ""
+msgstr "Liña de factura"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Invoice Month"
-msgstr ""
+msgstr "Mes de facturación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission__invoice_state
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__invoice_state
+#, fuzzy
 msgid "Invoice Status"
-msgstr ""
+msgstr "Estado da factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__invoice_date
+#, fuzzy
 msgid "Invoice date"
-msgstr ""
+msgstr "Data da factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields.selection,name:account_commission_oca.selection__commission_settlement__state__except_invoice
+#, fuzzy
 msgid "Invoice exception"
-msgstr ""
+msgstr "Excepción de factura"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.report_settlement_document
+#, fuzzy
 msgid "Invoice line"
-msgstr ""
+msgstr "Liña de factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields.selection,name:account_commission_oca.selection__commission_settlement__state__invoiced
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Invoiced"
-msgstr ""
+msgstr "Facturado"
 
 #. module: account_commission_oca
 #: model:ir.actions.act_window,name:account_commission_oca.action_invoicing_commission_settlement
 #: model:ir.ui.menu,name:account_commission_oca.menu_invoicing_settlements
+#, fuzzy
 msgid "Invoices Settlements"
-msgstr ""
+msgstr "Liquidación de facturas"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__journal_id
+#, fuzzy
 msgid "Journal"
-msgstr ""
+msgstr "Diario"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_account_move
+#, fuzzy
 msgid "Journal Entry"
-msgstr ""
+msgstr "Asento contable"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__write_uid
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__write_date
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_commission_settlement_line
+#, fuzzy
 msgid "Line of a commission settlement"
-msgstr ""
+msgstr "Liña de liquidación de comisións"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/models/commission_settlement.py:0
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_settlement_form
+#, fuzzy
 msgid "Make invoice"
-msgstr ""
+msgstr "Crear factura"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.commission_make_invoice_form
+#, fuzzy
 msgid "Make invoices"
-msgstr ""
+msgstr "Crear facturas"
 
 #. module: account_commission_oca
 #: model:res.groups,name:account_commission_oca.group_invoicing_commission
+#, fuzzy
 msgid "Manage invoices commissions"
-msgstr ""
+msgstr "Xestionar as comisións de facturas"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/wizards/wizard_invoice.py:0
+#, fuzzy
 msgid "No valid settlements to invoice."
-msgstr ""
+msgstr "Non hai liquidacións válidas para facturar."
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Not Settled"
-msgstr ""
+msgstr "Non liquidada"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__object_id
+#, fuzzy
 msgid "Parent"
-msgstr ""
+msgstr "Pai"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_commission_oca
 #: model:ir.model.fields.selection,name:account_commission_oca.selection__commission__invoice_state__paid
+#, fuzzy
 msgid "Payment Based"
-msgstr ""
+msgstr "Baseado en pagamentos"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__percentage
+#, fuzzy
 msgid "Percentage of commission"
-msgstr ""
+msgstr "Porcentaxe de comisión"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/models/commission_settlement.py:0
+#, fuzzy
 msgid "Period: from %(date_from)s to %(date_to)s"
-msgstr ""
+msgstr "Período: do %(date_from)s ao %(date_to)s"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move_line__product_id
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__product_id
+#, fuzzy
 msgid "Product for invoicing"
-msgstr ""
+msgstr "Produto para facturar"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.report_settlement_document
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_move_form
+#, fuzzy
 msgid "Regenerate agents"
-msgstr ""
+msgstr "Rexenerar axentes"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_settlement_form
+#, fuzzy
 msgid "Reset to draft"
-msgstr ""
+msgstr "Restablecer borrador"
 
 #. module: account_commission_oca
 #: model:ir.model.fields.selection,name:account_commission_oca.selection__commission_make_settle__settlement_type__sale_invoice
 #: model:ir.model.fields.selection,name:account_commission_oca.selection__commission_settlement__settlement_type__sale_invoice
+#, fuzzy
 msgid "Sales Invoices"
-msgstr ""
+msgstr "Facturas de vendas"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,help:account_commission_oca.field_commission__invoice_state
+#, fuzzy
 msgid ""
 "Select the invoice status for settling the commissions:\n"
 "* 'Invoice Based': Commissions are settled when the invoice is issued.\n"
 "* 'Payment Based': Commissions are settled when the invoice is paid."
 msgstr ""
+"Seleccione o estado da factura para liquidar as comisións:\n"
+"* 'Baseado en factura': As comisións liquidan cando se emite a factura.\n"
+"* 'Baseado en pagamento': As comisións liquidan cando se paga a factura."
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__settled
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__settled
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Settled"
-msgstr ""
+msgstr "Liquidado"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_commission_settlement
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move_line__settlement_id
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_invoice__settlement_ids
+#, fuzzy
 msgid "Settlement"
-msgstr ""
+msgstr "Liquidación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_bank_statement_line__settlement_count
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_move__settlement_count
+#, fuzzy
 msgid "Settlement Count"
-msgstr ""
+msgstr "Reconto de liquidación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_invoice_line_agent__settlement_line_ids
+#, fuzzy
 msgid "Settlement Line"
-msgstr ""
+msgstr "Liña de liquidación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_make_settle__settlement_type
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_settlement__settlement_type
+#, fuzzy
 msgid "Settlement Type"
-msgstr ""
+msgstr "Tipo de liquidación"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,help:account_commission_oca.field_account_move_line__settlement_id
+#, fuzzy
 msgid "Settlement that generates this invoice line"
-msgstr ""
+msgstr "Liquidación que xera esta liña de factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_account_bank_statement_line__settlement_ids
@@ -488,95 +578,119 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.commission_make_invoice_form
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_in_invoice_bill_tree_inherit
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_move_form
+#, fuzzy
 msgid "Settlements"
-msgstr ""
+msgstr "Liquidacións"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_settlement_line__invoice_line_id
+#, fuzzy
 msgid "Source invoice line"
-msgstr ""
+msgstr "Orixe da liña de factura"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_commission_settlement__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__price_subtotal
+#, fuzzy
 msgid "Subtotal"
-msgstr ""
+msgstr "Subtotal"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,help:account_commission_oca.field_commission_settlement__settlement_type
+#, fuzzy
 msgid ""
 "The source of the settlement, e.g. 'Sales invoice', 'Sales order', 'Purchase"
 " order'..."
 msgstr ""
+"A orixe da liquidación, por exemplo, 'Factura de venda', 'Pedido de venda', "
+"'Pedido de compra'..."
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "This Year"
-msgstr ""
+msgstr "Este ano"
 
 #. module: account_commission_oca
 #: model_terms:ir.actions.act_window,help:account_commission_oca.action_invoice_commission_analysis_report
+#, fuzzy
 msgid ""
 "This report performs analysis on your commissions added in invoice lines. "
 "You can check the amount and lines that will be settled by date, product, "
 "product category, aget, etc. Use this report to perform analysis on invoice "
 "lines agents not beeing settled yet."
 msgstr ""
+"Este informe realiza unha análise das comisións engadidas nas liñas de "
+"factura. Pode consultar o importe e os detalles das liñas que se van "
+"liquidar segundo criterios como data, produto, categoría de produto, "
+"antigüidade, entre outros. Utilice este informe para analizar as liñas de "
+"factura que aínda non foron liquidadas."
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__price_unit
+#, fuzzy
 msgid "Unit Price"
-msgstr ""
+msgstr "Prezo unitario"
 
 #. module: account_commission_oca
 #: model:ir.model.fields,field_description:account_commission_oca.field_invoice_commission_analysis_report__uom_id
+#, fuzzy
 msgid "Unit of Measure"
-msgstr ""
+msgstr "Unidade de medida"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_commission_make_invoice
+#, fuzzy
 msgid "Wizard for making an invoice from a settlement"
-msgstr ""
+msgstr "Asistente para facer unha factura a partir dunha liquidación"
 
 #. module: account_commission_oca
 #: model:ir.model,name:account_commission_oca.model_commission_make_settle
+#, fuzzy
 msgid "Wizard for settling commissions"
-msgstr ""
+msgstr "Asistente para a liquidación de comisións"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/models/account_move.py:0
+#, fuzzy
 msgid "You can't cancel an invoice with settled lines"
-msgstr ""
+msgstr "Non se pode cancelar unha factura con liñas liquidadas"
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/models/commission_settlement.py:0
+#, fuzzy
 msgid "You can't delete invoiced settlements."
-msgstr ""
+msgstr "Non se poden eliminar liquidacións facturadas."
 
 #. module: account_commission_oca
 #. odoo-python
 #: code:addons/account_commission_oca/models/account_move.py:0
+#, fuzzy
 msgid "You can't modify a settled line"
-msgstr ""
+msgstr "Non se pode modificar unha liña liquidada"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_graph
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_pivot
+#, fuzzy
 msgid "invoice Commission Analysis"
-msgstr ""
+msgstr "Análise de comisión facturada"
 
 #. module: account_commission_oca
 #: model_terms:ir.ui.view,arch_db:account_commission_oca.view_invoice_commission_analysis_search
+#, fuzzy
 msgid "invoices Commission Analysis"
-msgstr ""
+msgstr "Análise de comisións facturadas"
