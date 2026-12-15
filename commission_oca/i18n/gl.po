@@ -6,102 +6,126 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: commission_oca
 #. odoo-python
 #: code:addons/commission_oca/models/commission_mixin.py:0
+#, fuzzy
 msgid "%s commission agents"
-msgstr ""
+msgstr "%s comisionistas"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid "(keep empty for making the settlement of all agents)"
-msgstr ""
+msgstr "(manter baleiro para facer a liquidación de todos os axentes)"
 
 #. module: commission_oca
 #. odoo-python
 #: code:addons/commission_oca/models/commission_mixin.py:0
+#, fuzzy
 msgid "1 commission agent"
-msgstr ""
+msgstr "1 axente comisionado"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid ""
 "<span>\n"
 "                        No automatic settlements can be made. Install any extra\n"
 "                        commission module for having this feature enabled.\n"
 "                    </span>"
 msgstr ""
+"<span>\n"
+"                        Non se poden realizar liquidacións automáticas. "
+"Instale calquera\n"
+"                        módulo de comisión adicional para ter esta función "
+"activada.\n"
+"                    </span>"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Amount settled</strong>"
-msgstr ""
+msgstr "<strong>Importe liquidado</strong>"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Commission</strong>"
-msgstr ""
+msgstr "<strong>Comisión</strong>"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "<strong>Date</strong>"
-msgstr ""
+msgstr "<strong>Data</strong>"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
+#, fuzzy
 msgid "<strong>From:</strong>"
-msgstr ""
+msgstr "<strong>De:</strong>"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
+#, fuzzy
 msgid "<strong>To:</strong>"
-msgstr ""
+msgstr "<strong>Para:</strong>"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
+#, fuzzy
 msgid "<strong>Total</strong>"
-msgstr ""
+msgstr "<strong>Total</strong>"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_line_mixin__agent_id
@@ -111,18 +135,21 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_partner_form_agent
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_search
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_search
+#, fuzzy
 msgid "Agent"
-msgstr ""
+msgstr "Agente"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.res_partner_view_search
+#, fuzzy
 msgid "Agent Partners"
-msgstr ""
+msgstr "Axentes asociados"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_partner_form_agent
+#, fuzzy
 msgid "Agent information"
-msgstr ""
+msgstr "Información do axente"
 
 #. module: commission_oca
 #. odoo-python
@@ -133,92 +160,109 @@ msgstr ""
 #: model:ir.ui.menu,name:commission_oca.menu_agent_form
 #: model_terms:ir.ui.view,arch_db:commission_oca.res_partner_view_search
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid "Agents"
-msgstr ""
+msgstr "Axentes"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_mixin__agent_ids
+#, fuzzy
 msgid "Agents & commissions"
-msgstr ""
+msgstr "Axentes e comisións"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_mixin__agent_ids
+#, fuzzy
 msgid "Agents/Commissions related to the invoice line."
-msgstr ""
+msgstr "Axentes/comisións relacionados coa liña de factura."
 
 #. module: commission_oca
 #: model:ir.module.category,description:commission_oca.module_category_commission
+#, fuzzy
 msgid "Allows to handle commission related stuff."
-msgstr ""
+msgstr "Permite xestionar asuntos relacionados coas comisións."
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
+#, fuzzy
 msgid "Amount settled"
-msgstr ""
+msgstr "Importe liquidado"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__res_partner__settlement__annual
+#, fuzzy
 msgid "Annual"
-msgstr ""
+msgstr "Anual"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.commission_form
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__amount_base_type
+#, fuzzy
 msgid "Base"
-msgstr ""
+msgstr "Base"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__res_partner__settlement__biweekly
+#, fuzzy
 msgid "Bi-weekly"
-msgstr ""
+msgstr "Quincenal"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission__commission_type__section
+#, fuzzy
 msgid "By sections"
-msgstr ""
+msgstr "Por seccións"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__can_edit
+#, fuzzy
 msgid "Can Edit"
-msgstr ""
+msgstr "Pode editar"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_make_settle__can_settle
+#, fuzzy
 msgid "Can Settle"
-msgstr ""
+msgstr "Pode liquidar"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission_settlement__state__cancel
+#, fuzzy
 msgid "Canceled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_res_partner__agent
 #: model:ir.model.fields,help:commission_oca.field_res_users__agent
+#, fuzzy
 msgid "Check this field if the partner is a creditor or an agent."
-msgstr ""
+msgstr "Marque este campo se o socio é acredor ou un axente."
 
 #. module: commission_oca
 #. odoo-python
 #: code:addons/commission_oca/models/commission_mixin.py:0
 #: model:ir.model.fields,field_description:commission_oca.field_commission_mixin__commission_free
+#, fuzzy
 msgid "Comm. free"
-msgstr ""
+msgstr "Libre de comisión"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission
@@ -230,58 +274,68 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_res_users__commission_id
 #: model_terms:ir.ui.view,arch_db:commission_oca.commission_form
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
+#, fuzzy
 msgid "Commission"
-msgstr ""
+msgstr "Comisión"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_line_mixin__amount
+#, fuzzy
 msgid "Commission Amount"
-msgstr ""
+msgstr "Importe da comisión"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_form
+#, fuzzy
 msgid "Commission lines"
-msgstr ""
+msgstr "Liñas de comisión"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission_section
+#, fuzzy
 msgid "Commission section"
-msgstr ""
+msgstr "Sección de comisión"
 
 #. module: commission_oca
 #: model:ir.actions.act_window,name:commission_oca.action_commission
 #: model:ir.ui.menu,name:commission_oca.menu_commission_type
+#, fuzzy
 msgid "Commission types"
-msgstr ""
+msgstr "Tipos de comisión"
 
 #. module: commission_oca
 #: model:ir.module.category,name:commission_oca.module_category_commission
 #: model:ir.ui.menu,name:commission_oca.menu_commission
+#, fuzzy
 msgid "Commissions"
-msgstr ""
+msgstr "Comisións"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__company_id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__company_id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: commission_oca
 #: model:ir.ui.menu,name:commission_oca.menu_commission_management
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: commission_oca
 #. odoo-python
 #: code:addons/commission_oca/wizards/commission_make_settle.py:0
+#, fuzzy
 msgid "Created Settlements"
-msgstr ""
+msgstr "Liquidacións creadas"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__create_uid
@@ -289,8 +343,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__create_uid
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__create_uid
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__create_date
@@ -298,42 +353,49 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__create_date
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__create_date
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_res_partner__agent
 #: model:ir.model.fields,field_description:commission_oca.field_res_users__agent
+#, fuzzy
 msgid "Creditor/Agent"
-msgstr ""
+msgstr "Acredor/Agente"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_line_mixin__currency_id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__currency_id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__date
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_search
+#, fuzzy
 msgid "Date from month"
-msgstr ""
+msgstr "Data do mes"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_search
+#, fuzzy
 msgid "Date month"
-msgstr ""
+msgstr "Data do mes"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_commission_mixin_agent_only
+#, fuzzy
 msgid "Discard"
-msgstr ""
+msgstr "Descartar"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__display_name
@@ -341,72 +403,85 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__display_name
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__display_name
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__res_partner__agent_type__agent
+#, fuzzy
 msgid "External agent"
-msgstr ""
+msgstr "Axente externo"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__fix_qty
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission__commission_type__fixed
+#, fuzzy
 msgid "Fixed percentage"
-msgstr ""
+msgstr "Porcentaxe fixa"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_product_product__commission_free
 #: model:ir.model.fields,field_description:commission_oca.field_product_template__commission_free
+#, fuzzy
 msgid "Free of commission"
-msgstr ""
+msgstr "Libre de comisión"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__amount_from
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__date_from
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "Desde"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.commission_form
+#, fuzzy
 msgid "General information"
-msgstr ""
+msgstr "Información xeral"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_search
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.grouped_report_settlement_document
+#, fuzzy
 msgid "Grouped Settlement"
-msgstr ""
+msgstr "Liquidación agrupada"
 
 #. module: commission_oca
 #: model:ir.actions.report,name:commission_oca.action_grouped_report_settlement
+#, fuzzy
 msgid "Grouped settlement report"
-msgstr ""
+msgstr "Informe de liquidación agrupada"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__id
@@ -414,33 +489,39 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__id
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__write_uid
@@ -448,8 +529,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__write_uid
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__write_uid
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__write_date
@@ -457,213 +539,265 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__write_date
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__write_date
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission_settlement_line
+#, fuzzy
 msgid "Line of a commission settlement"
-msgstr ""
+msgstr "Liña de liquidación de comisións"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid "Make settlements"
-msgstr ""
+msgstr "Facer liquidacións"
 
 #. module: commission_oca
 #: model:res.groups,name:commission_oca.group_commission_manager
+#, fuzzy
 msgid "Manager"
-msgstr ""
+msgstr "Xerente"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission_settlement__settlement_type__manual
+#, fuzzy
 msgid "Manual"
-msgstr ""
+msgstr "Manual"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission__amount_base_type__net_amount
+#, fuzzy
 msgid "Margin (Amount - Cost)"
-msgstr ""
+msgstr "Marxe (Importe - Custo)"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission_mixin
+#, fuzzy
 msgid ""
 "Mixin model for applying to any object that wants to handle commissions"
 msgstr ""
+"Modelo mixin para aplicar a calquera obxecto que queira xestionar comisións"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission_line_mixin
+#, fuzzy
 msgid ""
 "Mixin model for having commission agent lines in any object inheriting from "
 "this one"
 msgstr ""
+"Modelo mixin para ter liñas de axente de comisións en calquera obxecto que "
+"herde deste"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__res_partner__settlement__monthly
+#, fuzzy
 msgid "Monthly"
-msgstr ""
+msgstr "Mensualmente"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__name
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: commission_oca
 #. odoo-python
 #: code:addons/commission_oca/models/commission_mixin.py:0
+#, fuzzy
 msgid "No commission agents"
-msgstr ""
+msgstr "Sen comisionistas"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_line_mixin__object_id
+#, fuzzy
 msgid "Parent"
-msgstr ""
+msgstr "Pai"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__percent
+#, fuzzy
 msgid "Percent"
-msgstr ""
+msgstr "Porcentaxe"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_product_template
 #: model:ir.model.fields,field_description:commission_oca.field_commission_mixin__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__res_partner__settlement__quaterly
+#, fuzzy
 msgid "Quarterly"
-msgstr ""
+msgstr "Trimestralmente"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.commission_form
+#, fuzzy
 msgid "Rates definition"
-msgstr ""
+msgstr "Definición de tarifas"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission__amount_base_type__gross_amount
+#, fuzzy
 msgid "Sale/Invoice Amount"
-msgstr ""
+msgstr "Importe da venda/factura"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_commission_mixin_agent_only
+#, fuzzy
 msgid "Save"
-msgstr ""
+msgstr "Gardar"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__section_ids
+#, fuzzy
 msgid "Sections"
-msgstr ""
+msgstr "Seccións"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission__amount_base_type
+#, fuzzy
 msgid ""
 "Select the base amount for computing the percentage:\n"
 "* 'Sale/Invoice Amount': percentage is computed from the amount put on sales order/invoice.\n"
 "* 'Margin (Amount - Cost)': percentage is computed from the profit only, taken the cost from the product."
 msgstr ""
+"Seleccione o importe base para calcular a porcentaxe:\n"
+"* 'Importe venda/factura': a porcentaxe calcúlase a partir do importe "
+"introducido no pedido de venda/factura.\n"
+"* 'Marxe (Importe - Custo)': a porcentaxe calcúlase unicamente a partir do "
+"beneficio, tendo en conta o custo do produto."
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid "Select the date up to which you want to make the settlements:"
-msgstr ""
+msgstr "Seleccione a data ata a que desexa facer as liquidacións:"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission__commission_type
+#, fuzzy
 msgid ""
 "Select the percentage type of the commission:\n"
 "* 'Fixed percentage': all commissions are computed with a fixed percentage. You can fill the percentage in the field \"Fixed percentage\".\n"
 "* 'By sections': percentage varies depending amount intervals. You can fill intervals and percentages in the section \"Rate definition\"."
 msgstr ""
+"Seleccione o tipo de porcentaxe da comisión:\n"
+"* \"Porcentaxe fixa\": todas as comisións compútanse cunha porcentaxe fixa. "
+"Pode cubrir a porcentaxe no campo \"Porcentaxe fixa\".\n"
+"* \"Por tramos\": a porcentaxe varía en función dos intervalos de importe. "
+"Pode cubrir os intervalos e porcentaxes no apartado \"Definición da tarifa\"."
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__res_partner__settlement__semi
+#, fuzzy
 msgid "Semi-annual"
-msgstr ""
+msgstr "Semestral"
 
 #. module: commission_oca
 #: model:ir.actions.act_window,name:commission_oca.action_agents_settlement
 #: model:ir.ui.menu,name:commission_oca.menu_commission_make_settle
+#, fuzzy
 msgid "Settle Commissions"
-msgstr ""
+msgstr "Liquidar comisións"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid "Settle commissions"
-msgstr ""
+msgstr "Liquidar comisións"
 
 #. module: commission_oca
 #: model:ir.model.fields.selection,name:commission_oca.selection__commission_settlement__state__settled
+#, fuzzy
 msgid "Settled"
-msgstr ""
+msgstr "Liquidado"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement_line__settled_amount
+#, fuzzy
 msgid "Settled Amount"
-msgstr ""
+msgstr "Importe liquidado"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_partner_form_agent
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_tree
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_tree
+#, fuzzy
 msgid "Settled total"
-msgstr ""
+msgstr "Total liquidado"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission_settlement
@@ -672,164 +806,202 @@ msgstr ""
 #: model:ir.model.fields,field_description:commission_oca.field_res_users__settlement_ids
 #: model_terms:ir.ui.view,arch_db:commission_oca.report_settlement_document
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_form
+#, fuzzy
 msgid "Settlement"
-msgstr ""
+msgstr "Liquidación"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__settlement_type
 #: model:ir.model.fields,field_description:commission_oca.field_commission_make_settle__settlement_type
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__settlement_type
+#, fuzzy
 msgid "Settlement Type"
-msgstr ""
+msgstr "Tipo de liquidación"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_graph
+#, fuzzy
 msgid "Settlement analysis"
-msgstr ""
+msgstr "Análise de liquidación"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__line_ids
+#, fuzzy
 msgid "Settlement lines"
-msgstr ""
+msgstr "Liñas de liquidación"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_search
+#, fuzzy
 msgid "Settlement lines search"
-msgstr ""
+msgstr "Busca de liñas de liquidación"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_res_partner__settlement
 #: model:ir.model.fields,field_description:commission_oca.field_res_users__settlement
+#, fuzzy
 msgid "Settlement period"
-msgstr ""
+msgstr "Período de liquidación"
 
 #. module: commission_oca
 #: model:ir.actions.report,name:commission_oca.action_report_settlement
+#, fuzzy
 msgid "Settlement report"
-msgstr ""
+msgstr "Informe de liquidación"
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_search
+#, fuzzy
 msgid "Settlement search"
-msgstr ""
+msgstr "Busca de liquidación"
 
 #. module: commission_oca
 #: model:ir.actions.act_window,name:commission_oca.action_commission_settlement
 #: model:ir.ui.menu,name:commission_oca.menu_settlement
 #: model:ir.ui.menu,name:commission_oca.menu_settlement_parent
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_partner_form_agent
+#, fuzzy
 msgid "Settlements"
-msgstr ""
+msgstr "Liquidacións"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__can_edit
+#, fuzzy
 msgid "Technical field for determining if user can edit settlements"
-msgstr ""
+msgstr "Campo técnico para determinar se o usuario pode editar liquidacións"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_make_settle__can_settle
+#, fuzzy
 msgid ""
 "Technical field for improving UX when no extra *commission is installed."
 msgstr ""
+"Campo técnico para mellorar a UX cando non está instalada ningunha *comisión "
+"adicional."
 
 #. module: commission_oca
 #. odoo-python
 #: code:addons/commission_oca/models/commission.py:0
+#, fuzzy
 msgid "The lower limit cannot be greater than upper one."
-msgstr ""
+msgstr "O límite inferior non pode ser maior que o superior."
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__settlement_type
+#, fuzzy
 msgid ""
 "The source of the settlement, e.g. 'Sales invoice', 'Sales order', 'Purchase"
 " order'..."
 msgstr ""
+"A orixe da liquidación, por exemplo, 'Factura de venda', 'Pedido de venda', "
+"'Pedido de compra'..."
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_res_partner__commission_id
 #: model:ir.model.fields,help:commission_oca.field_res_users__commission_id
+#, fuzzy
 msgid ""
 "This is the default commission used in the sales where this agent is "
 "assigned. It can be changed on each operation if needed."
 msgstr ""
+"Esta é a comisión predeterminada usada nas vendas nas que está asignado este "
+"axente. Pódese cambiar en cada operación se é necesario."
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_line_search
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settlement_search
+#, fuzzy
 msgid "This year"
-msgstr ""
+msgstr "Este ano"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_section__amount_to
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__date_to
+#, fuzzy
 msgid "To"
-msgstr ""
+msgstr "A"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__total
+#, fuzzy
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission__commission_type
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__agent_type
 #: model:ir.model.fields,field_description:commission_oca.field_res_partner__agent_type
 #: model:ir.model.fields,field_description:commission_oca.field_res_users__agent_type
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_make_settle__date_to
+#, fuzzy
 msgid "Up to"
-msgstr ""
+msgstr "Ata"
 
 #. module: commission_oca
 #: model:res.groups,name:commission_oca.group_commission_user
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: commission_oca
 #: model:ir.model.fields,field_description:commission_oca.field_commission_settlement__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: commission_oca
 #: model:ir.model.fields,help:commission_oca.field_commission_settlement__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: commission_oca
 #: model:ir.model,name:commission_oca.model_commission_make_settle
+#, fuzzy
 msgid "Wizard for settling commissions"
-msgstr ""
+msgstr "Asistente para a liquidación de comisións"
 
 #. module: commission_oca
 #: model:ir.model.constraint,message:commission_oca.constraint_account_invoice_line_agent_unique_agent
 #: model:ir.model.constraint,message:commission_oca.constraint_commission_line_mixin_unique_agent
 #: model:ir.model.constraint,message:commission_oca.constraint_sale_order_line_agent_unique_agent
+#, fuzzy
 msgid "You can only add one time each agent."
-msgstr ""
+msgstr "Só pode engadir cada axente unha vez."
 
 #. module: commission_oca
 #: model_terms:ir.ui.view,arch_db:commission_oca.view_settled_wizard
+#, fuzzy
 msgid "or"
-msgstr ""
+msgstr "ou"
