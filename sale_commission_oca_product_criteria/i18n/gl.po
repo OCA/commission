@@ -6,92 +6,108 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model,name:sale_commission_oca_product_criteria.model_account_invoice_line_agent
+#, fuzzy
 msgid "Agent detail of commission line in invoice lines"
-msgstr ""
+msgstr "Detalle do axente da liña de comisión nas liñas de factura"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model,name:sale_commission_oca_product_criteria.model_sale_order_line_agent
+#, fuzzy
 msgid "Agent detail of commission line in order lines"
-msgstr ""
+msgstr "Detalle do axente da liña de comisión nas liñas do pedido"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__applied_on__3_global
+#, fuzzy
 msgid "All Products"
-msgstr ""
+msgstr "Todos os produtos"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Amount (%)"
-msgstr ""
+msgstr "Importe (%)"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Amount (fixed)"
-msgstr ""
+msgstr "Importe (fixo)"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__based_on__sol
+#, fuzzy
 msgid "Any Sale Order Line"
-msgstr ""
+msgstr "Calquera liña de pedido de venda"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_account_invoice_line_agent__applied_commission_id
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_line_mixin__applied_commission_id
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__applied_commission_id
+#, fuzzy
 msgid "Applied Commission"
-msgstr ""
+msgstr "Comisión aplicada"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_account_invoice_line_agent__applied_commission_item_id
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__applied_commission_item_id
+#, fuzzy
 msgid "Applied Commission Item"
-msgstr ""
+msgstr "Detalle da comisión aplicada"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Applied Disc. (%)"
-msgstr ""
+msgstr "Desc. aplicado (%)"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.sale_commission_form_lines_mod
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Applied On"
-msgstr ""
+msgstr "Aplicado en"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__applied_on
+#, fuzzy
 msgid "Apply On"
-msgstr ""
+msgstr "Aplicar a"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__based_on
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__based_on
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Based On"
-msgstr ""
+msgstr "Baseado en"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid "Category: %(name)s"
-msgstr ""
+msgstr "Categoría: %(name)s"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model,name:sale_commission_oca_product_criteria.model_commission
@@ -100,280 +116,347 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_line_mixin__commission_id
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__commission_id
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.commission_item_search
+#, fuzzy
 msgid "Commission"
-msgstr ""
+msgstr "Comisión"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.commission_item_form_view
+#, fuzzy
 msgid "Commission Computation"
-msgstr ""
+msgstr "Cálculo da comisión"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model,name:sale_commission_oca_product_criteria.model_commission_item
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.commission_item_form_view
+#, fuzzy
 msgid "Commission Item"
-msgstr ""
+msgstr "Detalle da comisión"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_commission_item__applied_on
+#, fuzzy
 msgid "Commission Item applicable on selected option"
-msgstr ""
+msgstr "Detalle da comisión aplicable na opción seleccionada"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.actions.act_window,name:sale_commission_oca_product_criteria.commission_item_action
 #: model:ir.actions.act_window,name:sale_commission_oca_product_criteria.commission_item_action_tree
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.commission_item_search
+#, fuzzy
 msgid "Commission Items"
-msgstr ""
+msgstr "Detalles da comisión"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__commission_type
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__commission_type
+#, fuzzy
 msgid "Commission Type"
-msgstr ""
+msgstr "Tipo de comisión"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.ui.menu,name:sale_commission_oca_product_criteria.menu_sale_commissions_items
+#, fuzzy
 msgid "Commission Type Items"
-msgstr ""
+msgstr "Detalles do tipo de comisión"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.commission_item_form_view
+#, fuzzy
 msgid "Compute Price"
-msgstr ""
+msgstr "Calcular o prezo"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__discount
+#, fuzzy
 msgid "Discount (%)"
-msgstr ""
+msgstr "Desconto (%)"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_order_agent_form_inherit_sale_commission_oca_product_criteria_mod
+#, fuzzy
 msgid "Edit agents"
-msgstr ""
+msgstr "Editar axentes"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_commission_item__name
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_sale_order_line_agent__applied_on_name
+#, fuzzy
 msgid "Explicit rule name for this commission line."
-msgstr ""
+msgstr "Nome de regra explícito para esta liña de comisión."
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Final Amount"
-msgstr ""
+msgstr "Importe final"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__commission_type__fixed
+#, fuzzy
 msgid "Fixed"
-msgstr ""
+msgstr "Fixo"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__fixed_amount
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__fixed_amount
+#, fuzzy
 msgid "Fixed Amount"
-msgstr ""
+msgstr "Importe fixo"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.commission_item_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission__item_ids
+#, fuzzy
 msgid "Item"
-msgstr ""
+msgstr "Elemento"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model,name:sale_commission_oca_product_criteria.model_commission_line_mixin
+#, fuzzy
 msgid ""
 "Mixin model for having commission agent lines in any object inheriting from "
 "this one"
 msgstr ""
+"Modelo mixin para ter liñas de axente de comisións en calquera obxecto que "
+"herde deste"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__name
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__applied_on_name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__commission_type__percentage
+#, fuzzy
 msgid "Percentage"
-msgstr ""
+msgstr "Porcentaxe"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__percent_amount
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_sale_order_line_agent__percent_amount
+#, fuzzy
 msgid "Percentage Amount"
-msgstr ""
+msgstr "Importe porcentual"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid "Please specify the category for which this rule should be applied"
-msgstr ""
+msgstr "Especifique a categoría á que debe aplicarse esta regra"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid "Please specify the product for which this rule should be applied"
-msgstr ""
+msgstr "Especifique o produto ao que debe aplicarse esta regra"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid ""
 "Please specify the product variant for which this rule should be applied"
-msgstr ""
+msgstr "Especifique a variante de produto á que debe aplicarse esta regra"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.view_sale_order_line_tree_mod
+#, fuzzy
 msgid "Price Type"
-msgstr ""
+msgstr "Tipo de prezo"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__product_tmpl_id
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__applied_on__1_product
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__categ_id
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__applied_on__2_product_category
+#, fuzzy
 msgid "Product Category"
-msgstr ""
+msgstr "Categoría de produto"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__product_id
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission_item__applied_on__0_product_variant
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields.selection,name:sale_commission_oca_product_criteria.selection__commission__commission_type__product
+#, fuzzy
 msgid "Product criteria"
-msgstr ""
+msgstr "Criterios de produto"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid "Product: %(name)s"
-msgstr ""
+msgstr "Produto: %(name)s"
 
 #. module: sale_commission_oca_product_criteria
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.sale_commission_form_lines_mod
+#, fuzzy
 msgid "Rules"
-msgstr ""
+msgstr "Regras"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model,name:sale_commission_oca_product_criteria.model_sale_order_line
+#, fuzzy
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_commission__commission_type
+#, fuzzy
 msgid ""
 "Select the percentage type of the commission:\n"
 "* 'Fixed percentage': all commissions are computed with a fixed percentage. You can fill the percentage in the field \"Fixed percentage\".\n"
 "* 'By sections': percentage varies depending amount intervals. You can fill intervals and percentages in the section \"Rate definition\"."
 msgstr ""
+"Seleccione o tipo de porcentaxe da comisión:\n"
+"* \"Porcentaxe fixa\": todas as comisións compútanse cunha porcentaxe fixa. "
+"Pode cubrir a porcentaxe no campo \"Porcentaxe fixa\".\n"
+"* \"Por tramos\": a porcentaxe varía en función dos intervalos de importe. "
+"Pode cubrir os intervalos e porcentaxes no apartado \"Definición da tarifa\"."
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_commission_item__categ_id
+#, fuzzy
 msgid ""
 "Specify a product category if this rule only applies to products belonging "
 "to this category or its children categories. Keep empty otherwise."
 msgstr ""
+"Especifique unha categoría de produto se esta regra só se aplica aos "
+"produtos pertencentes a esa categoría ou ás súas categorías fillas. Deíxea "
+"baleira no caso contrario."
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_commission_item__product_id
+#, fuzzy
 msgid ""
 "Specify a product if this rule only applies to one product. Keep empty "
 "otherwise."
 msgstr ""
+"Especifique un produto se esta regra só se aplica a un produto. De non ser "
+"así, déíxao baleiro."
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,help:sale_commission_oca_product_criteria.field_commission_item__product_tmpl_id
+#, fuzzy
 msgid ""
 "Specify a template if this rule only applies to one product template. Keep "
 "empty otherwise."
 msgstr ""
+"Especifique un modelo se esta regra só se aplica a un modelo de produto. De "
+"non ser así, déíxao baleiro."
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid ""
 "There is done Sale Orders with this commission. Commission type change is "
 "not allowed."
 msgstr ""
+"Realizáronse pedidos de venda con esta comisión. Non se permite o cambio do "
+"tipo de comisión."
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid ""
 "There is posted Account Move Lines with this commission. Commission type "
 "change is not allowed."
 msgstr ""
+"Hai apuntes contables publicados con esta comisión. Non se permite o cambio "
+"do tipo de comisión."
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission__commission_type
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: sale_commission_oca_product_criteria
 #: model:ir.model.fields,field_description:sale_commission_oca_product_criteria.field_commission_item__commission_value
 #: model_terms:ir.ui.view,arch_db:sale_commission_oca_product_criteria.report_settlement_document
+#, fuzzy
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 #. module: sale_commission_oca_product_criteria
 #. odoo-python
 #: code:addons/sale_commission_oca_product_criteria/models/commission.py:0
+#, fuzzy
 msgid "Variant: %(name)s"
-msgstr ""
+msgstr "Variante: %(name)s"
