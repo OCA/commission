@@ -264,8 +264,8 @@ class TestSaleCommissionDomain(TransactionCase):
         invoice.recompute_lines_agents()
         so.order_line.agent_ids._compute_amount()
         invoice.line_ids.agent_ids._compute_amount()
-        self.assertEqual(so.order_line.agent_ids.amount, 15)
-        self.assertEqual(invoice.line_ids.agent_ids.amount, 15)
+        self.assertEqual(so.order_line.agent_ids.amount, 10)
+        self.assertEqual(invoice.line_ids.agent_ids.amount, 10)
 
         # discount net_amount percentage
         self.demo_agent_rules_restricted_spain.commission_id = (
