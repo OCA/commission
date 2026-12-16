@@ -3,7 +3,7 @@
 
 {
     "name": "Sales commissions from salesman",
-    "version": "16.0.1.0.1",
+    "version": "16.0.1.0.2",
     "author": "Tecnativa, " "Odoo Community Association (OCA)",
     "category": "Sales",
     "website": "https://github.com/OCA/commission",
