@@ -14,7 +14,19 @@ class TestSaleCommission(TransactionCase):
         cls.commission_model = cls.env["commission"]
         cls.company = cls.env.ref("base.main_company")
         cls.res_partner_model = cls.env["res.partner"]
-        cls.partner = cls.env.ref("base.res_partner_12")
+        cls.partner = cls.res_partner_model.create({"name": "Commission Customer"})
+        cls.rules_agent = cls.env.ref(
+            "sale_commission_product_criteria.demo_agent_rules"
+        )
+        cls.discount_agent = cls.res_partner_model.create(
+            {
+                "name": "Discount Agent",
+                "agent": True,
+                "commission_id": cls.env.ref(
+                    "sale_commission_product_criteria_discount.demo_commission_rules_discount"
+                ).id,
+            }
+        )
         cls.partner2 = cls.env.ref("base.res_partner_10")
         cls.sale_order_model = cls.env["sale.order"]
         cls.advance_inv_model = cls.env["sale.advance.payment.inv"]
@@ -98,10 +110,11 @@ class TestSaleCommission(TransactionCase):
         )
         self.com_item_4.write({"applied_on": "0_product_variant"})
 
+        self.partner.agent_ids = self.discount_agent
         # 1_product discount 0-10
         so_1 = self._create_sale_order(self.product_1, self.partner)
         so_1.recompute_lines_agents()
-        self.assertEqual(so_1.partner_agent_ids.name, "Agent Rules")
+        self.assertEqual(so_1.partner_agent_ids, self.discount_agent)
         so_1.order_line.agent_ids._compute_amount()
         self.assertEqual(so_1.order_line.agent_ids.based_on, "discount")
         self.assertEqual(so_1.order_line.agent_ids.amount, 15)
@@ -116,25 +129,27 @@ class TestSaleCommission(TransactionCase):
         )
         so_1.order_line.discount = 11
         so_1.recompute_lines_agents()
-        self.assertEqual(so_1.partner_agent_ids.name, "Agent Rules")
+        self.assertEqual(so_1.partner_agent_ids, self.discount_agent)
         so_1.order_line.agent_ids._compute_amount()
         self.assertEqual(so_1.order_line.agent_ids.based_on, "discount")
         self.assertEqual(so_1.order_line.agent_ids.amount, 7.5)
 
+        self.partner.agent_ids = self.rules_agent
         # 2_product_category
         so = self._create_sale_order(self.product_5, self.partner)
         so.recompute_lines_agents()
-        self.assertEqual(so.partner_agent_ids.name, "Agent Rules")
+        self.assertEqual(so.partner_agent_ids, self.rules_agent)
         self.assertEqual(so.order_line.agent_ids.amount, 20)
         so.action_confirm()
         invoice = self._invoice_sale_order(so)
         invoice.recompute_lines_agents()
+        invoice.action_post()
 
         # 1_product 5 %
         pp4 = self.product_template_4.product_variant_id
         so = self._create_sale_order(pp4, self.partner)
         so.recompute_lines_agents()
-        self.assertEqual(so.partner_agent_ids.name, "Agent Rules")
+        self.assertEqual(so.partner_agent_ids, self.rules_agent)
         self.assertEqual(so.order_line.agent_ids.amount, 50)
         so.action_confirm()
         invoice = self._invoice_sale_order(so)
@@ -143,7 +158,7 @@ class TestSaleCommission(TransactionCase):
         # 0_product_variant 15 %
         so = self._create_sale_order(self.product_4, self.partner)
         so.recompute_lines_agents()
-        self.assertEqual(so.partner_agent_ids.name, "Agent Rules")
+        self.assertEqual(so.partner_agent_ids, self.rules_agent)
         self.assertEqual(so.order_line.agent_ids.amount, 150)
         so.action_confirm()
         invoice = self._invoice_sale_order(so)
