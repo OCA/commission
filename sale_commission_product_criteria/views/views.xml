@@ -62,30 +62,6 @@
         </field>
     </record>
 
-    <record model="ir.ui.view" id="view_sale_order_line_tree_mod">
-        <field name="name">sale.order.line.agent.mod</field>
-        <field name="model">sale.order.line.agent</field>
-        <field name="priority" eval="99" />
-        <field name="inherit_id" ref="sale_commission.view_sale_order_line_tree" />
-        <field name="arch" type="xml">
-            <field name="commission_id" position="attributes">
-                <attribute name="invisible">1</attribute>
-            </field>
-            <field name="amount" position="before">
-                <field name="applied_on_name" string="Applied On" invisible="1" />
-                <field name="based_on" string="Based On" invisible="1" />
-                <field name="commission_type" string="Price Type" invisible="1" />
-                <field name="fixed_amount" string="Amount (fixed)" invisible="1" />
-                <field name="percent_amount" string="Amount (%)" invisible="1" />
-                <field name="discount" string="Applied Disc. (%)" invisible="1" />
-            </field>
-            <field name="amount" position="replace">
-                <field name="applied_commission_id" invisible="1" />
-                <field name="amount" string="Final Amount" />
-            </field>
-        </field>
-    </record>
-
     <!-- New views -->
     <record id="commission_item_form_view" model="ir.ui.view">
         <field name="name">commission.item.form</field>
