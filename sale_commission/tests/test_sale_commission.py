@@ -125,6 +125,7 @@ class TestSaleCommission(TestAccountCommission):
         with sale_order_form.order_line.new() as line_form:
             line_form.product_id = self.product
             line_form.product_uom_qty = 1
+            line_form.price_unit = 5.0
         sale_order = sale_order_form.save()
         agent = sale_order.order_line.agent_ids
         self._check_propagation(agent, self.commission_net_invoice, self.agent_monthly)
