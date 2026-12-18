@@ -181,11 +181,16 @@ class AccountInvoiceLineAgent(models.Model):
     def _compute_amount(self):
         for line in self:
             inv_line = line.object_id
+            # Express the quantity in the product unit of measure, as the
+            # product cost used for margin commissions is per that unit
+            quantity = inv_line.product_uom_id._compute_quantity(
+                inv_line.quantity, inv_line.product_id.uom_id, round=False
+            )
             line.amount = line._get_commission_amount(
                 line.commission_id,
                 inv_line.price_subtotal,
                 inv_line.product_id,
-                inv_line.quantity,
+                quantity,
             )
             # Refunds commissions are negative
             if line.invoice_id.move_type and "refund" in line.invoice_id.move_type:

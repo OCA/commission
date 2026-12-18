@@ -135,3 +135,26 @@ class TestSaleCommission(TestAccountCommission):
             inv_line.agent_ids[0].commission_id, self.commission_section_invoice
         )
         self.assertTrue(inv_line.agent_ids[0].agent_id, self.agent_monthly)
+
+    def test_sale_net_amount_commission_line_uom(self):
+        """The margin base uses the product cost per product unit of measure."""
+        self.product.standard_price = 5
+        dozen = self.env["uom.uom"].create(
+            {
+                "name": "Test Dozen",
+                "relative_factor": 12,
+                "relative_uom_id": self.env.ref("uom.product_uom_unit").id,
+            }
+        )
+        sale_order = self._create_sale_order(
+            self.agent_monthly, self.commission_net_invoice
+        )
+        sale_order.order_line.write(
+            {
+                "product_uom_qty": 1,
+                "product_uom_id": dozen.id,
+                "price_unit": 120,
+            }
+        )
+        # 10% of (120 - 12 units x 5)
+        self.assertAlmostEqual(sale_order.commission_total, 6.0)

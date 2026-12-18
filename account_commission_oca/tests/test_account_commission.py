@@ -522,3 +522,29 @@ class TestAccountCommission(TestCommissionBase):
             ]
         )
         self.assertEqual(2, len(settlements))
+
+    def test_net_amount_commission_line_uom(self):
+        """The margin base uses the product cost per product unit of measure."""
+        self.product.standard_price = 5
+        unit = self.env.ref("uom.product_uom_unit")
+        dozen = self.env["uom.uom"].create(
+            {"name": "Test Dozen", "relative_factor": 12, "relative_uom_id": unit.id}
+        )
+        invoice = self._create_invoice(self.agent_monthly, self.commission_net_invoice)
+        invoice.invoice_line_ids.write(
+            {"quantity": 12, "product_uom_id": unit.id, "price_unit": 10}
+        )
+        invoice_dozen = invoice.copy()
+        invoice_dozen.invoice_line_ids.write(
+            {"quantity": 1, "product_uom_id": dozen.id, "price_unit": 120}
+        )
+        # 10% of (120 - 12 units x 5) in both cases
+        self.assertAlmostEqual(invoice.commission_total, 6.0)
+        self.assertAlmostEqual(invoice_dozen.commission_total, 6.0)
+        refund = invoice_dozen._reverse_moves()
+        self.assertAlmostEqual(refund.commission_total, -6.0)
+        # Same line in Units at the same price: 10% of (120 - 1 unit x 5)
+        invoice_dozen.invoice_line_ids.write(
+            {"product_uom_id": unit.id, "price_unit": 120}
+        )
+        self.assertAlmostEqual(invoice_dozen.commission_total, 11.5)
