@@ -89,9 +89,14 @@ class SaleOrderLineAgent(models.Model):
     def _compute_amount(self):
         for line in self:
             order_line = line.object_id
+            # Express the quantity in the product unit of measure, as the
+            # product cost used for margin commissions is per that unit
+            quantity = order_line.product_uom_id._compute_quantity(
+                order_line.product_uom_qty, order_line.product_id.uom_id, round=False
+            )
             line.amount = line._get_commission_amount(
                 line.commission_id,
                 order_line.price_subtotal,
                 order_line.product_id,
-                order_line.product_uom_qty,
+                quantity,
             )
