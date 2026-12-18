@@ -1,11 +1,13 @@
 <?xml version="1.0" ?>
 <odoo>
 
+    <record id="demo_commission_rules_discount" model="commission">
+        <field name="name">Based on Discount Rules</field>
+        <field name="commission_type">product</field>
+    </record>
+
     <record id="demo_commission_rules_item_disc_1" model="commission.item">
-        <field
-            name="commission_id"
-            ref="sale_commission_product_criteria.demo_commission_rules"
-        />
+        <field name="commission_id" ref="demo_commission_rules_discount" />
         <field name="sequence" eval="1" />
         <field name="based_on">discount</field>
         <field name="applied_on">1_product</field>
@@ -20,10 +22,7 @@
     </record>
 
     <record id="demo_commission_rules_item_disc_2" model="commission.item">
-        <field
-            name="commission_id"
-            ref="sale_commission_product_criteria.demo_commission_rules"
-        />
+        <field name="commission_id" ref="demo_commission_rules_discount" />
         <field name="sequence" eval="2" />
         <field name="based_on">discount</field>
         <field name="applied_on">1_product</field>
